@@ -8,10 +8,10 @@
     let
       pkgs = nixpkgs.legacyPackages.x86_64-linux;
 
-      version = "2026.12.03-bbec887";
+      version = "2026.12.16-87a7459";
       hytale-launcher-zip = pkgs.fetchurl {
         url = "https://launcher.hytale.com/builds/release/linux/amd64/hytale-launcher-${version}.zip";
-        sha256 = "38a50372236523f10c99883059b68ec433becc152e8f7dbf14acd0b69b513da4";
+        sha256 = "1ca396941766e5287856a48514c7b2962c876d784632c8238506b2b3a848415c";
       };
       # The zip is prefixed with a signed update header that `unzip` rejects, bsdtar skips it.
       hytale-launcher-bin = pkgs.runCommand "hytale-launcher-bin-${version}" {
